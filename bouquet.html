@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8dce5">
+  <meta name="description" content="A bouquet and a little note for Syafiqah.">
+  <title>Your bouquet, Syafiqah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bouquet.css">
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+  <div class="confetti" aria-hidden="true"></div>
+  <main class="page">
+    <a class="back-link" href="index.html"><span aria-hidden="true">←</span> back to your greeting</a>
+    <header class="page-heading">
+      <p class="eyebrow"><span>✦</span> a little bouquet, just for you <span>✦</span></p>
+      <h1>For your <em>next chapter</em></h1>
+    </header>
+
+    <section class="art-card" aria-label="Animated graduation bouquet">
+      <canvas class="bouquet-canvas" id="bouquetCanvas" width="480" height="850" role="img" aria-label="A glowing bouquet of pink tulips assembles from stems and swirling petals, wrapped in kraft paper and tied with a pink bow.">
+        A bouquet of pink tulips wrapped in kraft paper and tied with a pink bow.
+      </canvas>
+      <span class="art-caption"><span class="caption-dot"></span> a bouquet for your bright beginning <span class="caption-flower">✿</span></span>
+    </section>
+
+    <section class="note-area" aria-labelledby="note-prompt">
+      <p class="note-prompt" id="note-prompt">there’s a little note for you</p>
+      <button class="envelope" id="openLetter" type="button" aria-label="Open your graduation note">
+        <span class="envelope-shadow" aria-hidden="true"></span>
+        <span class="envelope-shape" aria-hidden="true">
+          <span class="envelope-back"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-left"></span>
+          <span class="envelope-right"></span>
+          <span class="envelope-seal">♥</span>
+          <span class="envelope-stamp">S</span>
+        </span>
+      </button>
+      <p class="tap-label">tap to open</p>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="letterBackdrop" hidden>
+    <section class="letter" role="dialog" aria-modal="true" aria-labelledby="letterTitle" tabindex="-1">
+      <button class="close-button" id="closeLetter" type="button" aria-label="Close message">×</button>
+      <span class="letter-flower" aria-hidden="true">✿</span>
+      <h2 id="letterTitle">CONGRATULATIONS<br>ON YOUR GRADUATION<br><em>SYAFIQAH!</em></h2>
+      <div class="letter-rule" aria-hidden="true"><span>✦</span></div>
+      <p class="letter-copy">lambat sikit takpe kan :)</p>
+    </section>
+  </div>
+  <script src="bouquet.js"></script>
+</body>
+</html>
